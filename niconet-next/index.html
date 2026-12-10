@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NicoNet™</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <style>html,body{background:#050a0c;color:#cfe;font-family:system-ui,sans-serif}</style>
+    <script>
+      // Watchdog (9 Dec 2026): if the app has not drawn within 6s, or a script fails, reload once with a cache-busting
+      // address so a phone holding a stale or half-updated copy recovers by itself instead of showing a black screen.
+      (function () {
+        function recover(why) {
+          try {
+            if (sessionStorage.getItem('nico-recovered')) {
+              var r = document.getElementById('root');
+              if (r && !r.children.length) r.innerHTML = '<p style="padding:24px">Could not load (' + why + '). Close the app and reopen it, or check your signal.</p>';
+              return;
+            }
+            sessionStorage.setItem('nico-recovered', '1');
+          } catch (e) {}
+          location.replace(location.pathname + '?cb=' + Date.now() + location.hash);
+        }
+        window.addEventListener('error', function (e) { if (e && e.target && e.target.tagName === 'SCRIPT') recover('script'); }, true);
+        setTimeout(function () { var r = document.getElementById('root'); if (r && !r.children.length) recover('timeout'); }, 6000);
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-BvXXBI1N.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DNmtBFwq.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script src="./pdfx/pdfx.js?v=1" charset="utf-8"></script>
+  </body>
+</html>

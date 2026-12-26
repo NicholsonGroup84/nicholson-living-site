@@ -1,6 +1,9 @@
 /* In-app PDF viewer for NicoNet and NicoMGT.
    Every PDF opens in a full-screen panel with a Close (X) button, so nobody is ever stuck on a PDF.
-   Same-origin .pdf links, blob: and data: PDFs, and window.open() of any of those are handled here. */
+   Same-origin .pdf links, blob: and data: PDFs, and window.open() of any of those are handled here.
+   26 Dec 2026 (Paul Nicholson, stuck on a standing order picture with the back button greyed out): files held in
+   our own storage (standing order screenshots, ID photos, receipts, signed PDFs) open in this same panel too,
+   instead of a separate browser sheet, so there is always a Close button. */
 (function () {
   'use strict';
   if (window.__pdfx) return;
@@ -19,6 +22,7 @@
     '.pdfx-page canvas{display:block;width:100%;height:100%}' +
     '.pdfx-msg{padding:40px 20px;text-align:center;color:#8fa3a3;font-size:14px}' +
     '.pdfx-frame{display:block;width:100%;height:100%;border:0;background:#fff}' +
+    '.pdfx-img{display:block;margin:0 auto;max-width:none;height:auto;background:#fff}' +
     '.pdfx-sheet{max-width:560px;margin:0 auto;padding:24px 18px}' +
     '.pdfx-sheet h2{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:24px;margin:0 0 8px}' +
     '.pdfx-sheet p{color:#8fa3a3;font-size:14px;margin:0 0 20px}' +
@@ -185,6 +189,37 @@
     });
   }
 
+  /** A picture (standing order screenshot, ID photo, receipt) in the same panel: fits the screen, A+ to enlarge and pan. */
+  function openImage(url, title) {
+    var s = shell(title);
+    var big = false;
+    var zb = el('button', 'pdfx-btn', 'A+');
+    zb.type = 'button';
+    zb.setAttribute('aria-label', 'Zoom');
+    s.bar.appendChild(zb);
+    s.bar.appendChild(s.x);
+    var msg = el('div', 'pdfx-msg', 'Opening…');
+    s.body.appendChild(msg);
+    var img = el('img', 'pdfx-img');
+    img.alt = title || 'Picture';
+    function size() { img.style.width = (big ? 220 : 100) + '%'; }
+    size();
+    img.addEventListener('load', function () { if (state === s) msg.remove(); });
+    img.addEventListener('error', function () {
+      if (state !== s) return;
+      img.remove();
+      zb.remove();
+      msg.textContent = 'This picture could not be shown here. Close this and try again.';
+    });
+    zb.addEventListener('click', function () {
+      big = !big;
+      zb.textContent = big ? 'A−' : 'A+';
+      size();
+    });
+    img.src = url;
+    s.body.appendChild(img);
+  }
+
   function openTerms() {
     var s = shell('Terms of Employment');
     s.bar.appendChild(s.x);
@@ -206,13 +241,18 @@
     s.body.appendChild(sh);
   }
 
-  /** 'pdf' | 'terms' | null */
+  /** 'pdf' | 'image' | 'terms' | null */
   function kind(raw) {
     if (!raw) return null;
     var u;
     try { u = new URL(String(raw), location.href); } catch (e) { return null; }
     if (u.protocol === 'blob:') return 'pdf';
     if (u.protocol === 'data:') return /^data:application\/pdf/i.test(u.href) ? 'pdf' : null;
+    // Files in our own storage (signed links): pictures and PDFs open in the panel.
+    if (/\.supabase\.co$/i.test(u.hostname) && /^\/storage\/v1\/object\//.test(u.pathname)) {
+      if (/\.pdf$/i.test(u.pathname)) return 'pdf';
+      return /\.(jpe?g|png|webp|gif|heic|heif)$/i.test(u.pathname) ? 'image' : null;
+    }
     if (u.origin !== location.origin) return null;
     if (/\/docs\/terms-of-employment\.html$/i.test(u.pathname)) return 'terms';
     return /\.pdf$/i.test(u.pathname) ? 'pdf' : null;
@@ -221,7 +261,7 @@
   function nameOf(raw) {
     try {
       var p = new URL(String(raw), location.href).pathname.split('/').pop() || '';
-      p = decodeURIComponent(p).replace(/\.pdf$/i, '').replace(/[-_]+/g, ' ').trim();
+      p = decodeURIComponent(p).replace(/\.(pdf|jpe?g|png|webp|gif|heic|heif)$/i, '').replace(/[-_]+/g, ' ').trim();
       return p ? p.charAt(0).toUpperCase() + p.slice(1) : 'Document';
     } catch (e) { return 'Document'; }
   }
@@ -236,6 +276,7 @@
     e.preventDefault();
     e.stopPropagation();
     if (k === 'terms') openTerms();
+    else if (k === 'image') openImage(a.href, (a.getAttribute('data-title') || a.textContent || '').trim().slice(0, 80) || 'Picture');
     else openPdf(a.href, (a.getAttribute('data-title') || a.textContent || '').trim().slice(0, 80) || nameOf(a.href));
   }, true);
 
@@ -243,9 +284,10 @@
   window.open = function (url) {
     var k = url ? kind(url) : null;
     if (k === 'terms') { openTerms(); return null; }
+    if (k === 'image') { openImage(new URL(String(url), location.href).href, 'Picture'); return null; }
     if (k === 'pdf') { openPdf(new URL(String(url), location.href).href, nameOf(url) === 'Document' || /^blob:|^data:/i.test(String(url)) ? 'Document' : nameOf(url)); return null; }
     return nativeOpen.apply(window, arguments);
   };
 
-  window.__pdfx = { open: openPdf, terms: openTerms, close: close };
+  window.__pdfx = { open: openPdf, image: openImage, terms: openTerms, close: close };
 })();

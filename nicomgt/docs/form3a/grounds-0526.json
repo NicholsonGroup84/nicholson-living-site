@@ -1,0 +1,801 @@
+[
+ {
+  "code": "1",
+  "title": "Occupation by landlord or family",
+  "explanation": [
+   "This ground can be used if the landlord or a close family member needs to move into the property. The date that the tenant is asked to leave cannot be within the first 12 months of a new tenancy."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "The current tenancy began at least 1 year before the relevant date and the landlord who is seeking possession requires the dwelling-house as the only or principal home of any of the following—"
+   },
+   {
+    "i": 1,
+    "t": "(a) the landlord;"
+   },
+   {
+    "i": 1,
+    "t": "(b) the landlord’s spouse or civil partner or a person with whom the landlord lives as if they were married or in a civil partnership;"
+   },
+   {
+    "i": 1,
+    "t": "(c) the landlord’s—"
+   },
+   {
+    "i": 2,
+    "t": "(i) parent;"
+   },
+   {
+    "i": 2,
+    "t": "(ii) grandparent;"
+   },
+   {
+    "i": 2,
+    "t": "(iii) sibling;"
+   },
+   {
+    "i": 2,
+    "t": "(iv) child;"
+   },
+   {
+    "i": 2,
+    "t": "(v) grandchild;"
+   },
+   {
+    "i": 1,
+    "t": "(d) a child or grandchild of a person mentioned in paragraph (b)."
+   },
+   {
+    "i": 0,
+    "t": "A relationship of the half-blood is to be treated as a relationship of the whole blood."
+   },
+   {
+    "i": 0,
+    "t": "In the case of joint landlords seeking possession, references to “the landlord” in this ground are to be read as references to at least one of those joint landlords."
+   },
+   {
+    "i": 0,
+    "t": "When calculating whether the current tenancy began at least 1 year before the relevant date, both—"
+   },
+   {
+    "i": 1,
+    "t": "(a) the day when the current tenancy began, and"
+   },
+   {
+    "i": 1,
+    "t": "(b) the relevant date,"
+   },
+   {
+    "i": 0,
+    "t": "must be included in the calculation."
+   }
+  ],
+  "type": "mandatory",
+  "notice": "4 months",
+  "sort": 1
+ },
+ {
+  "code": "1A",
+  "title": "Sale of dwelling house",
+  "explanation": [
+   "This ground can be used if the landlord intends to sell the property. The date that the tenant is asked to leave cannot be within the first 12 months of a new tenancy."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "The following conditions are met —"
+   },
+   {
+    "i": 1,
+    "t": "(a) the landlord who is seeking possession intends to sell a freehold or leasehold interest in the dwelling-house or to grant a lease of the dwelling-house for a term certain of more than 21 years which is not terminable before the end of that term by notice given by or to the landlord;"
+   },
+   {
+    "i": 1,
+    "t": "(b) the assured tenancy on which the dwelling-house is let did not come into being by virtue of any provision of Schedule 1 to the Rent Act 1977 or section 4 of the Rent (Agriculture) Act 1976;"
+   },
+   {
+    "i": 1,
+    "t": "(c) either —"
+   },
+   {
+    "i": 2,
+    "t": "(i) the current tenancy began at least 1 year before the relevant date, or"
+   },
+   {
+    "i": 2,
+    "t": "(ii) at the relevant date, notice of a compulsory acquisition in relation to the dwelling-house has been given, the landlord intends to sell their interest in the dwelling-house to the acquiring authority and the acquiring authority intends to acquire it;"
+   },
+   {
+    "i": 1,
+    "t": "(d) the landlord seeking possession is not —"
+   },
+   {
+    "i": 2,
+    "t": "(i) a non-profit registered provider of social housing,"
+   },
+   {
+    "i": 2,
+    "t": "(ii) a body registered as a social landlord in the register maintained under section 1 of the Housing Act 1996,"
+   },
+   {
+    "i": 2,
+    "t": "(iii) a body registered as a social landlord in the register kept under section 20(1) of the Housing (Scotland) Act 2010,"
+   },
+   {
+    "i": 2,
+    "t": "(iv) a housing trust, within the meaning of the Housing Associations Act 1985, which is a charity, or"
+   },
+   {
+    "i": 2,
+    "t": "(v) where the dwelling-house is social housing within the meaning of Part 2 of the Housing and Regeneration Act 2008, a profit-making registered provider of social housing."
+   },
+   {
+    "i": 0,
+    "t": "In paragraph (c)(ii), “sell” includes transfer."
+   },
+   {
+    "i": 0,
+    "t": "When calculating whether the current tenancy began at least 1 year before the relevant date, both —"
+   },
+   {
+    "i": 1,
+    "t": "(a) the day when the current tenancy began, and"
+   },
+   {
+    "i": 1,
+    "t": "(b) the relevant date,"
+   },
+   {
+    "i": 0,
+    "t": "must be included in the calculation."
+   }
+  ],
+  "type": "mandatory",
+  "notice": "4 months",
+  "sort": 2
+ },
+ {
+  "code": "4A",
+  "title": "Student accommodation for occupation by students",
+  "explanation": [
+   "This ground can be used if the property is a house in multiple occupation (HMO). A property is considered a HMO when it is occupied by at least three people who form more than one household and they share facilities such as a toilet, bathroom, or kitchen.",
+   "This ground may be relied upon during the period between 1 June and 30 September each year when an HMO is occupied by full-time students and the property is required for a new group of students for the next academic year.",
+   "This ground cannot be used if the tenancy was entered into more than six months before the date the tenants could move in. Prior notice must also have been given for this ground to be used."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "The following conditions are met—"
+   },
+   {
+    "i": 1,
+    "t": "(a) the dwelling-house is in an HMO or is an HMO,"
+   },
+   {
+    "i": 1,
+    "t": "(b) the tenant meets the student test when the tenancy is entered into,"
+   },
+   {
+    "i": 1,
+    "t": "(c) the landlord or, in the case of joint landlords, at least one of them, gives the tenant, before the tenancy is entered into, a written statement of the landlord’s wish to be able to recover possession on the basis that—"
+   },
+   {
+    "i": 2,
+    "t": "(i) the tenant meets the student test when the tenancy is entered into, and"
+   },
+   {
+    "i": 2,
+    "t": "(ii) the landlord intends, on the next occasion on which the dwelling-house is let, to let it to a tenant who meets the student test when that new tenancy is entered into,"
+   },
+   {
+    "i": 1,
+    "t": "(d) the period—"
+   },
+   {
+    "i": 2,
+    "t": "(i) beginning with the day on which the tenancy was entered into, and"
+   },
+   {
+    "i": 2,
+    "t": "(ii) ending with the day on which the tenant was entitled to possession of the dwelling-house,"
+   },
+   {
+    "i": 1,
+    "t": "is six months or less,",
+    "tail": true
+   },
+   {
+    "i": 1,
+    "t": "(e) the relevant date falls within the period beginning with 1 June and ending with 30 September in any year, and"
+   },
+   {
+    "i": 1,
+    "t": "(f) the landlord seeking possession intends, on the next occasion on which the dwelling-house is let, to let it to a tenant who meets the student test when that new tenancy is entered into."
+   },
+   {
+    "i": 0,
+    "t": "For the purposes of the conditions in paragraphs (b), (c) and (f), a tenant meets the student test when a tenancy is entered into if—"
+   },
+   {
+    "i": 1,
+    "t": "(a) the tenant is a full-time student at that time, or"
+   },
+   {
+    "i": 1,
+    "t": "(b) at that time, the landlord reasonably believes that the tenant would become a full-time student during the tenancy."
+   },
+   {
+    "i": 0,
+    "t": "But, in a case where two or more persons are or would be the tenant, the tenant does not meet the student test unless all of those persons meet that test."
+   },
+   {
+    "i": 0,
+    "t": "In this ground, “full-time student” means a person receiving education provided by means of a full-time course—"
+   },
+   {
+    "i": 1,
+    "t": "(a) of any description mentioned in Schedule 6 to the Education Reform Act 1988 provided by an institution in England or Wales;"
+   },
+   {
+    "i": 1,
+    "t": "(b) of any description mentioned in section 38(2) of the Further and Higher Education (Scotland) Act 1992 provided by an institution in Scotland;"
+   },
+   {
+    "i": 1,
+    "t": "(c) of any description mentioned in Schedule 1 to the Further Education (Northern Ireland) Order 1997 (S.I. 1997/1772 (N.I. 15)) provided by an institution in Northern Ireland."
+   },
+   {
+    "i": 0,
+    "t": "In a case where, because of paragraph 8(7) of Schedule 1 to the 1988 Act, a tenancy becomes an assured tenancy, the condition in paragraph (c) of the first paragraph of this ground is met if the written statement referred to there is given within the period of 28 days beginning with the date on which the tenancy becomes an assured tenancy."
+   }
+  ],
+  "type": "mandatory",
+  "notice": "4 months",
+  "sort": 3
+ },
+ {
+  "code": "7",
+  "title": "Death of tenant",
+  "explanation": [
+   "A tenancy can sometimes be transferred to another person when the original tenant dies. This process is called succession. It usually happens when a person who lived with the tenant before they died, such as a spouse or a partner, takes over the tenancy.",
+   "If someone takes over the tenancy in this way, this ground for possession normally cannot be used.",
+   "There are exceptions which include tenancies that:",
+   "•    have already been inherited once before •   have special succession rules, for example, some social housing tenancies This ground can be used if, for example, a person inherits a tenancy but was not living in the property immediately before the tenant’s death.",
+   "There is usually a time limit for starting the process. In most cases, action cannot be taken if 12 months have passed since the tenant’s death. However, the court may allow a later date depending on when the landlord became aware of the death."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "The tenancy has devolved on a person (the “new tenant”) under the will or intestacy of the former tenant and the proceedings for the recovery of possession are begun not later than twelve months after the death of the former tenant or, if the court so directs, after the date on which, in the opinion of the court, the landlord or, in the case of joint landlords, any one of them became aware of the former tenant’s death."
+   },
+   {
+    "i": 0,
+    "t": "But, if the new tenant is occupying the dwelling-house as the new tenant’s only or principal home immediately before the death of the former tenant, an order for possession on this Ground may not be made unless—"
+   },
+   {
+    "i": 1,
+    "t": "(a) the tenancy has previously devolved on the former tenant under a will or intestacy (whenever that devolution occurred), or"
+   },
+   {
+    "i": 1,
+    "t": "(b) the tenancy is a special tenancy immediately before the death of the former tenant."
+   },
+   {
+    "i": 0,
+    "t": "In this Ground “special tenancy” means—"
+   },
+   {
+    "i": 1,
+    "t": "(a) a tenancy of social housing (within the meaning given by Part 2 of the Housing and Regeneration Act 2008) where the landlord is a private registered provider of social housing;"
+   },
+   {
+    "i": 1,
+    "t": "(b) a tenancy entered into pursuant to a rent-to-buy agreement (which has the same meaning as in Ground 1B) where the landlord is a private registered provider of social housing;"
+   },
+   {
+    "i": 1,
+    "t": "(c) a tenancy of supported accommodation, within the meaning given by paragraph 12 of Schedule 2;"
+   },
+   {
+    "i": 1,
+    "t": "(d) a tenancy where the former tenant’s occupation of the dwelling-house is in pursuance of a local housing authority’s duty to the tenant under section 193 of the Housing Act 1996 (and here “local housing authority” has the same meaning as in Ground 5G);"
+   },
+   {
+    "i": 1,
+    "t": "(e) a tenancy which meets the conditions in paragraphs (a), (b), (d) and (e) in the first paragraph of Ground 5H."
+   },
+   {
+    "i": 0,
+    "t": "For the purposes of this ground, the acceptance by the landlord of rent from a new tenant after the death of the former tenant shall not be regarded as creating a new tenancy, unless the landlord agrees in writing to a change (as compared with the tenancy before the death) in the amount of the rent, the period or length of term of the tenancy, the premises which are let or any other term of the tenancy."
+   }
+  ],
+  "type": "mandatory",
+  "notice": "2 months",
+  "sort": 4
+ },
+ {
+  "code": "7A",
+  "title": "Severe antisocial or criminal behaviour",
+  "explanation": [
+   "This ground can be used if the tenant, or someone living with them or visiting them, has been convicted of criminal behaviour or has breached an order intended to prevent antisocial behaviour.",
+   "It can also be used if the council or police have obtained a closure order that prevents access to the property for more than 48 hours.",
+   "No notice period is required under this ground, so the landlord can apply to the court for possession immediately. However, the court cannot make a possession order until 14 days have passed."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "Any of the following conditions is met."
+   },
+   {
+    "i": 0,
+    "t": "Condition 1 is that—"
+   },
+   {
+    "i": 1,
+    "t": "(a) the tenant, or a person residing in or visiting the dwelling-house, has been convicted of a serious offence, and"
+   },
+   {
+    "i": 1,
+    "t": "(b) the serious offence—"
+   },
+   {
+    "i": 2,
+    "t": "(i) was committed (wholly or partly) in, or in the locality of, the dwelling-house,"
+   },
+   {
+    "i": 2,
+    "t": "(ii) was committed elsewhere against a person with a right (of whatever description) to reside in, or occupy housing accommodation in the locality of, the dwelling-house, or"
+   },
+   {
+    "i": 2,
+    "t": "(iii) was committed elsewhere against the landlord of the dwelling-house, or a person employed (whether or not by the landlord) in connection with the exercise of the landlord's housing management functions, and directly or indirectly related to or affected those functions."
+   },
+   {
+    "i": 0,
+    "t": "Condition 2 is that a court has found in relevant proceedings that the tenant, or a person residing in or visiting the dwelling-house, has breached a provision of an injunction under section 1 of the Anti-social Behaviour, Crime and Policing Act 2014, other than a provision requiring a person to participate in a particular activity, and—"
+   },
+   {
+    "i": 1,
+    "t": "(a) the breach occurred in, or in the locality of, the dwelling-house, or"
+   },
+   {
+    "i": 1,
+    "t": "(b) the breach occurred elsewhere and the provision breached was a provision intended to prevent—"
+   },
+   {
+    "i": 2,
+    "t": "(i) conduct that is capable of causing nuisance or annoyance to a person with a right (of whatever description) to reside in, or occupy housing accommodation in the locality of, the dwelling-house, or"
+   },
+   {
+    "i": 2,
+    "t": "(ii) conduct that is capable of causing nuisance or annoyance to the landlord of the dwelling-house, or a person employed (whether or not by the landlord) in connection with the exercise of the landlord's housing management functions, and that is directly or indirectly related to or affects those functions."
+   },
+   {
+    "i": 0,
+    "t": "Condition 3 is that the tenant, or a person residing in or visiting the dwelling-house, has been convicted of an offence under section 30 of the Anti-social Behaviour, Crime and Policing Act 2014 or section 339 of the Sentencing Code consisting of a breach of a provision of a criminal behaviour order prohibiting a person from doing anything described in the order, and the offence involved—"
+   },
+   {
+    "i": 1,
+    "t": "(a) a breach that occurred in, or in the locality of, the dwelling-house, or"
+   },
+   {
+    "i": 1,
+    "t": "(b) a breach that occurred elsewhere of a provision intended to prevent—"
+   },
+   {
+    "i": 2,
+    "t": "(i) behaviour that causes or is likely to cause harassment, alarm or distress to a person with a right (of whatever description) to reside in, or occupy housing accommodation in the locality of, the dwelling-house, or"
+   },
+   {
+    "i": 2,
+    "t": "(ii) behaviour that causes or is likely to cause harassment, alarm or distress to the landlord of the dwelling-house, or a person employed (whether or not by the landlord) in connection with the exercise of the landlord's housing management functions, and that is directly or indirectly related to or affects those functions."
+   },
+   {
+    "i": 0,
+    "t": "Condition 4 is that—"
+   },
+   {
+    "i": 1,
+    "t": "(a) the dwelling-house is or has been subject to a closure order under section 80 of the Anti-social Behaviour, Crime and Policing Act 2014, and"
+   },
+   {
+    "i": 1,
+    "t": "(b) access to the dwelling-house has been prohibited (under the closure order or under a closure notice issued under section 76 of that Act) for a continuous period of more than 48 hours."
+   },
+   {
+    "i": 0,
+    "t": "Condition 5 is that—"
+   },
+   {
+    "i": 1,
+    "t": "(a) the tenant, or a person residing in or visiting the dwelling-house, has been convicted of an offence under—"
+   },
+   {
+    "i": 2,
+    "t": "(i) section 80(4) of the Environmental Protection Act 1990 (breach of abatement notice in relation to statutory nuisance), or"
+   },
+   {
+    "i": 2,
+    "t": "(ii) section 82(8) of that Act (breach of court order to abate statutory nuisance etc.), and"
+   },
+   {
+    "i": 1,
+    "t": "(b) the nuisance concerned was noise emitted from the dwelling-house which was a statutory nuisance for the purposes of Part 3 of that Act by virtue of section 79(1)(g) of that Act (noise emitted from premises so as to be prejudicial to health or a nuisance)."
+   },
+   {
+    "i": 0,
+    "t": "Condition 1, 2, 3, 4 or 5 is not met if—"
+   },
+   {
+    "i": 1,
+    "t": "(a) there is an appeal against the conviction, finding or order concerned which has not been finally determined, abandoned or withdrawn, or"
+   },
+   {
+    "i": 1,
+    "t": "(b) the final determination of the appeal results in the conviction, finding or order being overturned."
+   },
+   {
+    "i": 0,
+    "t": "In this ground—"
+   },
+   {
+    "i": 0,
+    "t": "“relevant proceedings” means-"
+   },
+   {
+    "i": 1,
+    "t": "(a) proceedings for an offence under Section I1 of the Anti-Social Behaviour, Crime and Policing Act 2014,"
+   },
+   {
+    "i": 1,
+    "t": "(b) Proceedings under Schedule 2 to that act, or"
+   },
+   {
+    "i": 1,
+    "t": "(c) Proceedings for contempt of court;"
+   },
+   {
+    "i": 0,
+    "t": "“serious offence” means an offence which—"
+   },
+   {
+    "i": 1,
+    "t": "(a) was committed on or after the day on which this ground comes into force,"
+   },
+   {
+    "i": 1,
+    "t": "(b) is specified, or falls within a description specified, in Schedule 2A to the Housing Act 1985 at the time the offence was committed and at the time the court is considering the matter, and"
+   },
+   {
+    "i": 1,
+    "t": "(c) is not an offence that is triable only summarily by virtue of section 22 of the Magistrates' Courts Act 1980 (either-way offences where value involved is small)."
+   }
+  ],
+  "type": "mandatory",
+  "notice": "none",
+  "sort": 5
+ },
+ {
+  "code": "7B",
+  "title": "No right to rent",
+  "explanation": [
+   "This ground can be used if a tenant or another occupier does not have the legal right to rent under immigration law, and the Secretary of State gives notice to the landlord.",
+   "For more information, refer to the refer to the Right to Rent guidance."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "Both of the following conditions are met in relation to a dwelling-house in England."
+   },
+   {
+    "i": 0,
+    "t": "Condition 1 is that the Secretary of State has given a notice in writing to the landlord or, in the case of joint landlords, one or more of them which identifies—"
+   },
+   {
+    "i": 1,
+    "t": "(a) the tenant or, in the case of joint tenants, one or more of them, or"
+   },
+   {
+    "i": 1,
+    "t": "(b) one or more other persons aged 18 or over who are occupying the dwelling-house,"
+   },
+   {
+    "i": 0,
+    "t": "as a person or persons disqualified as a result of their immigration status from occupying the dwelling-house under the tenancy."
+   },
+   {
+    "i": 0,
+    "t": "Condition 2 is that the person or persons named in the notice—"
+   },
+   {
+    "i": 1,
+    "t": "(a) fall within paragraph (a) or (b) of condition 1, and"
+   },
+   {
+    "i": 1,
+    "t": "(b) are disqualified as a result of their immigration status from occupying the dwelling-house under the tenancy."
+   },
+   {
+    "i": 0,
+    "t": "For the purposes of this ground a person (“P”) is disqualified as a result of their immigration status from occupying the dwelling-house under the tenancy if—"
+   },
+   {
+    "i": 1,
+    "t": "(a) P is not a relevant national, and"
+   },
+   {
+    "i": 1,
+    "t": "(b) P does not have a right to rent in relation to the dwelling-house."
+   },
+   {
+    "i": 0,
+    "t": "P does not have a right to rent in relation to the dwelling-house if—"
+   },
+   {
+    "i": 1,
+    "t": "(a) P requires leave to enter or remain in the United Kingdom but does not have it, or"
+   },
+   {
+    "i": 1,
+    "t": "(b) P's leave to enter or remain in the United Kingdom is subject to a condition preventing P from occupying the dwelling-house."
+   },
+   {
+    "i": 0,
+    "t": "But P is to be treated as having a right to rent in relation to a dwelling-house if the Secretary of State has granted P permission for the purposes of this ground to occupy a dwelling-house under an assured tenancy."
+   },
+   {
+    "i": 0,
+    "t": "In this ground “relevant national” means—"
+   },
+   {
+    "i": 1,
+    "t": "(a) a British citizen,"
+   },
+   {
+    "i": 1,
+    "t": "(aa) an Irish citizen, or"
+   },
+   {
+    "i": 1,
+    "t": "(ab) a person who is not an Irish citizen and who has leave to enter or remain in the United Kingdom which was granted by virtue of residence scheme immigration rules within the meaning given by section 17 of the European Union (Withdrawal Agreement) Act 2020."
+   }
+  ],
+  "type": "mandatory",
+  "notice": "2 weeks",
+  "sort": 6
+ },
+ {
+  "code": "8",
+  "title": "Rent arrears",
+  "explanation": [
+   "This ground can be used if the tenant owes at least three months’ rent if they pay rent monthly, or at least 13 weeks’ rent if the rent is paid weekly or fortnightly.",
+   "The arrears must be at or above these amounts both when the notice is served and at the date of the court hearing.",
+   "If the arrears are reduced below these amounts before the hearing, possession cannot be granted under this ground.",
+   "Any rent arrears caused by delays in receiving Universal Credit or other benefits are ignored when calculating the level of arrears for this ground."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "Both at the date of the service of the notice under section 8 of this Act relating to the proceedings for possession and at the date of the hearing—"
+   },
+   {
+    "i": 1,
+    "t": "(a) if rent is payable weekly or fortnightly, at least thirteen weeks’ rent is unpaid;"
+   },
+   {
+    "i": 1,
+    "t": "(b) if rent is payable monthly, at least three months’ rent is unpaid;"
+   },
+   {
+    "i": 0,
+    "t": "and for the purpose of this ground “rent” means rent lawfully due from the tenant."
+   },
+   {
+    "i": 0,
+    "t": "When calculating how much rent is unpaid for the purpose of this ground, if the tenant is entitled to receive an amount for housing as part of an award of universal credit under Part 1 of the Welfare Reform Act 2012, any amount that was unpaid only because the tenant had not yet received the payment of that award is to be ignored."
+   }
+  ],
+  "type": "mandatory",
+  "notice": "4 weeks",
+  "sort": 7
+ },
+ {
+  "code": "10",
+  "title": "Any rent arrears",
+  "explanation": [
+   "This ground can be used if the tenant owes any amount of rent.",
+   "Possession can only be granted if the court considers it reasonable in the circumstances."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "Some rent lawfully due from the tenant—"
+   },
+   {
+    "i": 1,
+    "t": "(a) is unpaid on the date on which the proceedings for possession are begun; and"
+   },
+   {
+    "i": 1,
+    "t": "(b) except where subsection (1)(b) of section 8 of this Act applies, was in arrears at the date of the service of the notice under that section relating to those proceedings."
+   }
+  ],
+  "type": "discretionary",
+  "notice": "4 weeks",
+  "sort": 8
+ },
+ {
+  "code": "11",
+  "title": "Persistent arrears",
+  "explanation": [
+   "This ground can be used if the tenant has repeatedly delayed paying rent.",
+   "Possession can only be granted if the court considers it reasonable in the circumstances."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "Whether or not any rent is in arrears on the date on which proceedings for possession are begun, the tenant has persistently delayed paying rent which has become lawfully due."
+   }
+  ],
+  "type": "discretionary",
+  "notice": "4 weeks",
+  "sort": 9
+ },
+ {
+  "code": "12",
+  "title": "Breach of tenancy",
+  "explanation": [
+   "This ground can be used if the tenant has broken one or more terms of the tenancy agreement that are not related to paying rent.",
+   "Possession can only be granted if the court considers it reasonable in the circumstances."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "Any obligation of the tenancy (other than one related to the payment of rent) has been broken or not performed."
+   }
+  ],
+  "type": "discretionary",
+  "notice": "2 weeks",
+  "sort": 10
+ },
+ {
+  "code": "13",
+  "title": "Deterioration of property",
+  "explanation": [
+   "This ground can be used if the tenant or someone else living in the property has allowed the condition of the property to get worse.",
+   "Possession can only be granted if the court considers it reasonable in the circumstances."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "The condition of the dwelling-house or any of the common parts has deteriorated owing to acts of waste by, or the neglect or default of, the tenant or any other person residing in the dwelling-house and, in the case of an act of waste by, or the neglect or default of, a person lodging with the tenant or a sub-tenant of his, the tenant has not taken such steps as he ought reasonably to have taken for the removal of the lodger or sub-tenant."
+   },
+   {
+    "i": 0,
+    "t": "For the purposes of this ground, “common parts” means any part of a building comprising the dwelling-house and any other premises which the tenant is entitled under the terms of the tenancy to use in common with the occupiers of other dwelling-houses in which the landlord has an estate or interest."
+   }
+  ],
+  "type": "discretionary",
+  "notice": "2 weeks",
+  "sort": 11
+ },
+ {
+  "code": "14",
+  "title": "Antisocial behaviour",
+  "explanation": [
+   "This ground can be used if the tenant, or anyone living in or visiting the property, commits antisocial behaviour.",
+   "The behaviour does not have to occur in the property – it can happen nearby.",
+   "It can also be used if the tenant or someone living in or visiting the property has committed a serious offence near the property or has used the property for immoral or illegal purposes.",
+   "Possession can only be granted if the court considers it reasonable in the circumstances."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "The tenant or a person residing in or visiting the dwelling-house—"
+   },
+   {
+    "i": 1,
+    "t": "(a) has been guilty of conduct causing or likely to cause a nuisance or annoyance to a person residing, visiting or otherwise engaging in a lawful activity in the locality,"
+   },
+   {
+    "i": 1,
+    "t": "(aa)has been guilty of conduct causing or likely to cause a nuisance or annoyance to the landlord of the dwelling-house, or a person employed (whether or not by the landlord) in connection with the exercise of the landlord's housing management functions, and that is directly or indirectly related to or affects those functions, or"
+   },
+   {
+    "i": 1,
+    "t": "(b) has been convicted of—"
+   },
+   {
+    "i": 2,
+    "t": "(i) using the dwelling-house or allowing it to be used for immoral or illegal purposes, or"
+   },
+   {
+    "i": 2,
+    "t": "(ii) an indictable offence committed in, or in the locality of, the dwelling-house."
+   }
+  ],
+  "type": "discretionary",
+  "notice": "none",
+  "sort": 12
+ },
+ {
+  "code": "14ZA",
+  "title": "Rioting",
+  "explanation": [
+   "This ground can be used if the tenant, or another adult living in the property, has been convicted of a serious offence during a riot.",
+   "Possession can only be granted if the court considers it reasonable in the circumstances."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "The tenant or an adult residing in the dwelling-house has been convicted of an indictable offence which took place during, and at the scene of, a riot in the United Kingdom."
+   },
+   {
+    "i": 0,
+    "t": "In this Ground—"
+   },
+   {
+    "i": 0,
+    "t": "“adult” means a person aged 18 or over;"
+   },
+   {
+    "i": 0,
+    "t": "“indictable offence” does not include an offence that is triable only summarily by virtue of section 22 of the Magistrates' Courts Act 1980 (either way offences where value involved is small);"
+   },
+   {
+    "i": 0,
+    "t": "“riot” is to be construed in accordance with section 1 of the Public Order Act 1986."
+   },
+   {
+    "i": 0,
+    "t": "This Ground applies only in relation to dwelling-houses in England."
+   }
+  ],
+  "type": "discretionary",
+  "notice": "2 weeks",
+  "sort": 13
+ },
+ {
+  "code": "15",
+  "title": "Deterioration of furniture",
+  "explanation": [
+   "This ground can be used if the tenant or another person living at the property has allowed the condition of the furniture to get worse.",
+   "Possession can only be granted if the court considers it reasonable in the circumstances."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "The condition of any furniture provided for use under the tenancy has, in the opinion of the court, deteriorated owing to ill-treatment by the tenant or any other person residing in the dwelling-house and, in the case of ill-treatment by a person lodging with the tenant or by a sub-tenant of his, the tenant has not taken such steps as he ought reasonably to have taken for the removal of the lodger or sub-tenant."
+   }
+  ],
+  "type": "discretionary",
+  "notice": "2 weeks",
+  "sort": 14
+ },
+ {
+  "code": "17",
+  "title": "False statement",
+  "explanation": [
+   "This ground can be used if the tenant, or someone acting because the tenant prompted them to, has given false information to get the property.",
+   "Possession can only be granted if the court considers it reasonable in the circumstances."
+  ],
+  "wording": [
+   {
+    "i": 0,
+    "t": "The tenant is the person, or one of the persons, to whom the tenancy was granted and the landlord was induced to grant the tenancy by a false statement made knowingly or recklessly by—"
+   },
+   {
+    "i": 1,
+    "t": "(a) the tenant, or"
+   },
+   {
+    "i": 1,
+    "t": "(b) a person acting at the tenant’s instigation."
+   }
+  ],
+  "type": "discretionary",
+  "notice": "2 weeks",
+  "sort": 15
+ }
+]
